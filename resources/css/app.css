@@ -1541,7 +1541,6 @@ body {
     flex: 0 0 58px;
     align-items: center;
     justify-content: center;
-    border: 4px solid #f49b21;
     border-radius: 50%;
     background: #fff;
     color: #292524;
@@ -2393,6 +2392,7 @@ body {
     --premium-muted: #78716c;
     --premium-border: #e7e5e4;
     --premium-font: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --premium-display-font: 'Newsreader', Georgia, serif;
     background: #fff;
     color: var(--premium-text);
     font-family: var(--premium-font);
@@ -2404,6 +2404,14 @@ body {
 .premium-public h4 {
     font-family: var(--premium-font);
     letter-spacing: -0.045em;
+}
+
+.premium-public .reference-hero-inner > p:first-child {
+    font-family: var(--premium-font);
+}
+
+.premium-public .reference-hero h1 {
+    font-weight: 700;
 }
 
 .premium-public a {
@@ -2643,7 +2651,7 @@ body {
     gap: 9px;
     margin: 0;
     color: var(--premium-orange-deep);
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 800;
     letter-spacing: 0.16em;
 }
@@ -2694,8 +2702,9 @@ body {
     align-items: center;
     gap: 9px;
     color: var(--premium-text);
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
+    line-height: 1.5;
     transition: color 180ms ease;
 }
 
@@ -3104,20 +3113,22 @@ body {
 .premium-featured-copy h2,
 .premium-steps-heading h2,
 .premium-faq-intro h2,
+.premium-upcoming-heading h2,
 .premium-cta h2 {
     margin: 17px 0 0;
     font-size: clamp(34px, 4vw, 48px);
-    font-weight: 700;
-    line-height: 1.16;
-    letter-spacing: -0.06em;
+    font-family: var(--premium-display-font);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
 }
 
 .premium-section-heading > p:last-child {
     max-width: 490px;
     margin: 17px auto 0;
     color: var(--premium-muted);
-    font-size: 13px;
-    line-height: 1.85;
+    font-size: 15px;
+    line-height: 1.7;
 }
 
 .premium-platform-grid {
@@ -3179,17 +3190,18 @@ body {
 
 .premium-platform-card h3 {
     margin: 22px 0 0;
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 700;
     letter-spacing: -0.035em;
+    line-height: 1.4;
 }
 
 .premium-platform-card > p {
-    min-height: 45px;
+    min-height: 46px;
     margin: 9px 0 0;
     color: var(--premium-muted);
-    font-size: 11px;
-    line-height: 1.8;
+    font-size: 14px;
+    line-height: 1.65;
 }
 
 .premium-platform-card > a {
@@ -3197,7 +3209,7 @@ body {
     gap: 8px;
     margin-top: 17px;
     color: var(--premium-orange-deep);
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 800;
 }
 
@@ -3223,8 +3235,8 @@ body {
     max-width: 360px;
     margin: 17px 0 22px;
     color: var(--premium-muted);
-    font-size: 12px;
-    line-height: 1.9;
+    font-size: 14px;
+    line-height: 1.7;
 }
 
 .premium-featured-event {
@@ -3268,7 +3280,7 @@ body {
 
 .premium-event-category {
     color: var(--premium-orange-deep);
-    font-size: 9px;
+    font-size: 11px;
     font-weight: 800;
     letter-spacing: 0.13em;
     text-transform: uppercase;
@@ -3276,14 +3288,15 @@ body {
 
 .premium-featured-event-details h3 {
     margin: 9px 0 0;
-    font-size: 19px;
+    font-size: 20px;
+    line-height: 1.35;
 }
 
 .premium-featured-event-details > p {
     margin: 8px 0 16px;
     color: var(--premium-muted);
-    font-size: 11px;
-    line-height: 1.75;
+    font-size: 14px;
+    line-height: 1.65;
 }
 
 .premium-featured-event-details > div {
@@ -3293,13 +3306,14 @@ body {
     border-top: 1px solid #f5f5f4;
     padding-top: 14px;
     color: var(--premium-muted);
-    font-size: 10px;
+    font-size: 12px;
+    line-height: 1.5;
 }
 
 .premium-featured-event-details strong {
     flex: 0 0 auto;
     color: var(--premium-orange-deep);
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .premium-upcoming {
@@ -3319,7 +3333,7 @@ body {
 .premium-upcoming-heading h2 {
     margin: 10px 0 0;
     font-size: 33px;
-    letter-spacing: -0.06em;
+    letter-spacing: -0.025em;
 }
 
 .premium-upcoming-heading > a {
@@ -3459,14 +3473,16 @@ body {
 
 .premium-step h3 {
     margin: 18px 0 0;
-    font-size: 13px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.45;
 }
 
 .premium-step p {
     margin: 7px 0 0;
     color: var(--premium-muted);
-    font-size: 10px;
-    line-height: 1.8;
+    font-size: 14px;
+    line-height: 1.65;
 }
 
 .premium-faq {
@@ -3486,8 +3502,8 @@ body {
     max-width: 300px;
     margin: 17px 0 20px;
     color: var(--premium-muted);
-    font-size: 12px;
-    line-height: 1.8;
+    font-size: 14px;
+    line-height: 1.7;
 }
 
 .premium-faq-list article {
@@ -3514,8 +3530,9 @@ body {
 }
 
 .premium-faq-list button > span:first-child {
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 700;
+    line-height: 1.5;
 }
 
 .premium-faq-toggle {
@@ -3542,8 +3559,8 @@ body {
 .premium-faq-list article > div {
     padding: 0 45px 18px 0;
     color: var(--premium-muted);
-    font-size: 11px;
-    line-height: 1.85;
+    font-size: 14px;
+    line-height: 1.65;
 }
 
 .premium-cta {
@@ -3551,27 +3568,49 @@ body {
     overflow: hidden;
     background: var(--premium-text);
     color: #fff;
-    padding: 75px 32px;
+    padding: clamp(72px, 8vw, 104px) 32px;
 }
 
 .premium-cta-content {
+    display: grid;
     position: relative;
     z-index: 2;
     width: min(1100px, 100%);
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+        "eyebrow eyebrow"
+        "title action";
+    align-items: end;
+    column-gap: clamp(24px, 5vw, 72px);
+    row-gap: 22px;
     margin: 0 auto;
 }
 
 .premium-cta .premium-eyebrow {
+    grid-area: eyebrow;
     color: #fdba74;
 }
 
 .premium-cta h2 {
-    margin-bottom: 25px;
+    grid-area: title;
+    max-width: 20ch;
+    margin: 0;
     font-size: clamp(36px, 4vw, 50px);
+    line-height: 1.14;
 }
 
 .premium-cta h2 span {
     color: #fb923c;
+}
+
+.premium-cta-content > .premium-button {
+    grid-area: action;
+    justify-self: end;
+}
+
+.premium-cta .premium-button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
 }
 
 .premium-button-light {
@@ -3935,11 +3974,38 @@ body {
     }
 
     .premium-cta {
-        padding: 64px 20px;
+        padding: 56px 20px;
+    }
+
+    .premium-cta-content {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "eyebrow"
+            "title"
+            "action";
+        row-gap: 18px;
     }
 
     .premium-cta h2 {
-        font-size: 37px;
+        max-width: 18ch;
+        font-size: clamp(32px, 9.5vw, 37px);
+    }
+
+    .premium-cta-content > .premium-button {
+        justify-self: start;
+    }
+
+    .premium-cta-decoration {
+        top: -220px;
+        right: -260px;
+        width: 460px;
+        height: 460px;
+    }
+
+    .premium-cta-mark {
+        right: 20px;
+        bottom: -34px;
+        font-size: clamp(112px, 28vw, 170px);
     }
 
     .premium-footer-main {

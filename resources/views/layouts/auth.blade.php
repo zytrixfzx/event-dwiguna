@@ -10,7 +10,7 @@
     <div class="flex min-h-screen items-center justify-center px-4 py-10">
         <div class="w-full max-w-md">
             <a href="{{ route('home') }}" class="mb-8 flex items-center justify-center gap-3">
-                <span class="flex h-11 w-11 items-center justify-center border border-stone-300 bg-white font-display text-lg font-semibold text-dwiguna-dark">DE</span>
+                <img src="{{ asset('images/school/logo.png') }}" alt="" class="h-11 w-11 object-contain">
                 <span>
                     <span class="block font-display text-2xl leading-none tracking-tight text-charcoal">EVENT DWIGUNA</span>
                     <span class="mt-1 block text-[10px] font-semibold uppercase tracking-[0.24em] text-stone-500">Administrator</span>

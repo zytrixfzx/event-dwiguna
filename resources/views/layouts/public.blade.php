@@ -68,7 +68,7 @@
         </div>
     </nav>
 
-    <main id="main-content">
+    <main id="main-content" @class(['premium-public' => request()->routeIs('home')])>
         @if (session('success') || session('error'))
             <div class="reference-flash">
                 @if (session('success'))
