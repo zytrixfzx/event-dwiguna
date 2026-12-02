@@ -40,7 +40,7 @@
         <section class="mt-6 border border-stone-200 bg-white p-6">
             <p class="text-[11px] font-semibold uppercase tracking-[0.24em] text-stone-400">Pemindaian</p>
             <h2 class="mt-2 font-display text-2xl text-charcoal">Arahkan kamera ke QR tiket</h2>
-            <p class="mt-2 text-sm leading-6 text-stone-500">Kamera langsung aktif. Pilih jenis absensi; input tiket tersedia sebagai cadangan.</p>
+            <p class="mt-2 text-sm leading-6 text-stone-500">Kamera tetap aktif setelah tiket diproses untuk memindai peserta berikutnya. Input tiket tersedia sebagai cadangan.</p>
 
             <div class="relative mt-5 overflow-hidden border border-stone-800 bg-charcoal" x-show="camera" x-cloak x-transition.opacity.duration.200ms>
                 <video id="ticket-scanner-video" class="mx-auto max-h-80 w-full object-contain" autoplay playsinline muted></video>

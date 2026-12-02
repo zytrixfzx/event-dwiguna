@@ -120,6 +120,7 @@ Alpine.data('ticketScanner', () => ({
     camera: false,
     cameraSession: 0,
     cameraReadTimeout: null as number | null,
+    lastScannedPayload: '',
     scanUrl: '',
     scannerControls: null as IScannerControls | null,
 
@@ -253,8 +254,17 @@ Alpine.data('ticketScanner', () => ({
                     }
 
                     if (result) {
-                        this.payload = result.getText();
-                        this.stopCamera();
+                        const payload = result.getText();
+                        if (payload === this.lastScannedPayload) {
+                            return;
+                        }
+
+                        this.lastScannedPayload = payload;
+                        this.payload = payload;
+                        if (this.cameraReadTimeout !== null) {
+                            window.clearTimeout(this.cameraReadTimeout);
+                            this.cameraReadTimeout = null;
+                        }
                         void this.submit();
                         return;
                     }
@@ -267,13 +277,15 @@ Alpine.data('ticketScanner', () => ({
                             errorKind === 'ChecksumException' ||
                             errorKind === 'FormatException'
                         ) {
+                            if (errorKind === 'NotFoundException') {
+                                this.lastScannedPayload = '';
+                            }
                             return;
                         }
 
                         this.error = error.message
                             ? `Pemindaian QR gagal: ${error.message}`
                             : `Pemindaian QR gagal (${errorKind}).`;
-                        this.stopCamera();
                     }
                 },
             );
